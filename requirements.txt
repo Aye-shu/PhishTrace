@@ -9,5 +9,7 @@ python-whois
 dnspython
 tldextract
 shap
-playwrightstreamlit
-pip install flask flask-cors
+streamlit
+flask
+flask-cors
+playwright
