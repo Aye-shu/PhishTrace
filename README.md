@@ -173,8 +173,9 @@ PhishTrace analyzes `.eml` files for phishing indicators:
 ```bash
 python src/main_pipeline.py examples/phishing_sample.eml
 ## 📁 Project Structure
-
 ```
+```
+````
 PhishTrace/
 ├── README.md
 ├── requirements.txt
@@ -203,7 +204,7 @@ PhishTrace/
     ├── architecture.md
     └── limitations.md
 ```
-
+```
 ```
 
 ## 🔬 Technical Details
