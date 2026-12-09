@@ -6,7 +6,7 @@
 [![License](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 [![Status](https://img.shields.io/badge/Status-Phase%201%20Complete-brightgreen.svg)]()
 
----
+```
 
 ## 📖 Overview
 
@@ -16,9 +16,9 @@ PhishTrace is a phishing detection and investigation tool that combines **machin
 **Institution:** Southeast University 
 **Purpose:** Undergraduate research project for fully-funded master's applications in Cybersecurity, Information Security, and Digital Forensics.
 
----
+```
 
-
+```
 Update the Project Status table:
 
 ```markdown
@@ -29,9 +29,9 @@ Update the Project Status table:
 | **Phase 3** | Evidence Capture (Screenshots, HTML) | ✅ **Complete** |
 | **Phase 4** | Report Generation (HTML) | ✅ **Complete** |
 | **Phase 5** | Email Analysis (.eml) | ✅ **Complete** |
-| **Phase 6** | Web Interface & Polish | ✅ **Complete** |
+| **Phase 6** | Web Interface & Polish | ✅ **Complete** | 
 
----
+```
 
 ## 📊 Results So Far
 
@@ -51,11 +51,11 @@ Update the Project Status table:
 | http://192.168.1.1/login/verify | SUSPICIOUS | 45/100 |
 | http://secure-login-verify.tk/account/update | PHISHING | 60/100 |
 
----
-
+```
+```
 ## 🏗️ Architecture
 
-```
+
 ┌──────────────┐
 │   URL Input  │
 └──────┬───────┘
@@ -91,7 +91,7 @@ Update the Project Status table:
 └──────────────────┘
 ```
 
----
+```
 
 ## 📄 Sample Investigation Report
 
@@ -112,7 +112,7 @@ PhishTrace generates professional HTML investigation reports. Here's what a repo
 ```bash
 python src/main_pipeline.py "https://example.com"
 
-----
+```
 
 ## 🚀 Quick Start
 
@@ -164,7 +164,7 @@ Reasons:
 ============================================================
 
 
----
+```
 
 ## 📧 Email Analysis
 
@@ -204,7 +204,7 @@ PhishTrace/
     └── limitations.md
 ```
 
----
+```
 
 ## 🔬 Technical Details
 
@@ -222,15 +222,15 @@ PhishTrace/
 
 ### Hybrid Approach
 The system combines ML predictions with heuristic rules for defense-in-depth. When heuristics strongly indicate phishing (score ≥ 40), they override the ML prediction.
-
----
+```
+```
 ## 📚 Documentation
 
 - [Model Evaluation Report](reports/model_evaluation.md)
 - [Explainability](docs/explainability.md)
 - [Architecture](docs/architecture.md)
 - [Limitations](docs/limitations.md)
-
+```
 ## 🔍 Explainability
 
 PhishTrace explains every prediction using SHAP values:
@@ -243,9 +243,10 @@ Top Contributing Features (SHAP):
 
 
 See [explainability documentation](docs/explainability.md) for details.
+```
 
----
-
+```
+```
 ## 🛣️ Roadmap
 
 - [x] Phase 1: URL Detector (ML + Heuristics)
@@ -254,9 +255,7 @@ See [explainability documentation](docs/explainability.md) for details.
 - [ ] Phase 4: Report Generation
 - [ ] Phase 5: Email Analysis
 - [ ] Phase 6: Polish & Demo
-
----
-
+``
 ## 🖥️ Live Demo
 
 Run the web interface locally:
@@ -264,8 +263,8 @@ Run the web interface locally:
 ```bash
 pip install -r requirements.txt
 streamlit run app.py
+```
 
-----
 Features
 🔗 URL Investigation — Enter any URL to get instant analysis
 
@@ -276,8 +275,8 @@ Features
 🧠 SHAP Explanations — See which features drove the decision
 
 📄 Report Downloads — Export professional HTML reports
-
----
+```
+```
 
 ## ⚠️ Safety Notice
 
@@ -286,12 +285,13 @@ Features
 - This tool is for **defensive purposes only**
 - Evidence should be reviewed by qualified analysts
 
----
-
+```
+```
 ## 📄 License
 
 MIT License - see [LICENSE](LICENSE) for details.
 
----
-
+```
+```
 **Built with ❤️ for cybersecurity research**
+```
