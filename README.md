@@ -31,7 +31,7 @@ Update the Project Status table:
 
 ---
 
-```
+
 
 ## 📊 Results So Far
 
@@ -172,9 +172,9 @@ PhishTrace analyzes `.eml` files for phishing indicators:
 
 ```bash
 python src/main_pipeline.py examples/phishing_sample.eml
+```
 ## 📁 Project Structure
-```
-```
+
 ````
 PhishTrace/
 ├── README.md
@@ -203,10 +203,8 @@ PhishTrace/
 └── docs/
     ├── architecture.md
     └── limitations.md
-```
-```
-```
 
+````
 ## 🔬 Technical Details
 
 ### Dataset
