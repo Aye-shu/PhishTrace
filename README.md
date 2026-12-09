@@ -209,10 +209,12 @@ PhishTrace/
 ## 🔬 Technical Details
 
 ### Dataset
-- **Source:** UCI Machine Learning Repository
-- **Samples:** 11,055 URLs
-- **Features:** 30
-- **Split:** 80% training / 20% testing
+| Parameter | Details |
+| :--- | :--- |
+| **Dataset Source** | UCI Machine Learning Repository |
+| **Total Samples** | 11,055 URLs |
+| **Features** | 30 |
+| **Data Split** | 80% Training / 20% Testing |
 
 ### Models
 - **Logistic Regression:** Baseline linear classifier
