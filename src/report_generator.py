@@ -516,17 +516,17 @@ def generate_email_report(analysis_result, output_path=None):
 </body>
 </html>
 """
-
-            if output_path is None:
+if output_path is None:
         temp_dir = tempfile.gettempdir()
         timestamp = datetime.now().strftime('%Y%m%d_%H%M%S')
         output_path = os.path.join(temp_dir, f'email_investigation_{timestamp}.html')
 
     with open(output_path, 'w', encoding='utf-8') as f:
         f.write(html)
-        
+
     print(f"✅ Email report saved: {output_path}")
     return output_path
+
 
 
 if __name__ == "__main__":
