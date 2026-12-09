@@ -6,7 +6,7 @@
 [![License](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 [![Status](https://img.shields.io/badge/Status-Phase%201%20Complete-brightgreen.svg)]()
 
-```
+---
 
 ## 📖 Overview
 
@@ -16,12 +16,10 @@ PhishTrace is a phishing detection and investigation tool that combines **machin
 **Institution:** Southeast University 
 **Purpose:** Undergraduate research project for fully-funded master's applications in Cybersecurity, Information Security, and Digital Forensics.
 
-```
+---
 
-```
 Update the Project Status table:
 
-```markdown
 | Phase | Description | Status |
 |-------|-------------|--------|
 | **Phase 1** | URL Detector (ML + Heuristics) | ✅ **Complete** |
@@ -29,7 +27,9 @@ Update the Project Status table:
 | **Phase 3** | Evidence Capture (Screenshots, HTML) | ✅ **Complete** |
 | **Phase 4** | Report Generation (HTML) | ✅ **Complete** |
 | **Phase 5** | Email Analysis (.eml) | ✅ **Complete** |
-| **Phase 6** | Web Interface & Polish | ✅ **Complete** | 
+| **Phase 6** | Web Interface & Polish | ✅ **Complete** |
+
+---
 
 ```
 
