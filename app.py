@@ -123,6 +123,12 @@ with st.sidebar:
 if input_type == "URL":
     st.subheader("🔗 Investigate a URL")
 
+    # Initialize session state variables for URL
+    if "url_result" not in st.session_state:
+        st.session_state.url_result = None
+    if "url_report_html" not in st.session_state:
+        st.session_state.url_report_html = None
+
     col1, col2 = st.columns([3, 1])
     with col1:
         url = st.text_input(
@@ -135,8 +141,13 @@ if input_type == "URL":
 
     if investigate_btn and url:
         with st.spinner("Analyzing URL..."):
-            result = predict_url(url)
+            st.session_state.url_result = predict_url(url)
+            st.session_state.url_report_html = None # Reset old report
 
+    # Display results if they exist in session state
+    if st.session_state.url_result:
+        result = st.session_state.url_result
+        
         # Verdict
         verdict = result['verdict']
         verdict_class = verdict.lower()
@@ -201,20 +212,27 @@ if input_type == "URL":
         if st.button("📄 Generate Full Investigation Report", type="primary"):
             with st.spinner("Generating report..."):
                 report_path = generate_report(result)
+                with open(report_path, 'r', encoding='utf-8') as f:
+                    st.session_state.url_report_html = f.read()
 
-            with open(report_path, 'r', encoding='utf-8') as f:
-                report_html = f.read()
-
+        # Show Download Button if report is generated
+        if st.session_state.url_report_html:
             st.download_button(
                 label="⬇️ Download Report (HTML)",
-                data=report_html,
-                file_name=os.path.basename(report_path),
+                data=st.session_state.url_report_html,
+                file_name="PhishTrace_Report.html",
                 mime="text/html"
             )
 
 
 elif input_type == "Email (.eml file)":
     st.subheader("📧 Investigate an Email")
+
+    # Initialize session state variables for Email
+    if "email_result" not in st.session_state:
+        st.session_state.email_result = None
+    if "email_report_html" not in st.session_state:
+        st.session_state.email_report_html = None
 
     uploaded_file = st.file_uploader(
         "Upload a .eml file:",
@@ -229,7 +247,15 @@ elif input_type == "Email (.eml file)":
             tmp_path = tmp.name
 
         with st.spinner("Analyzing email..."):
-            result = analyze_email(tmp_path)
+            st.session_state.email_result = analyze_email(tmp_path)
+            st.session_state.email_report_html = None # Reset old report
+
+        # Cleanup
+        os.unlink(tmp_path)
+
+    # Display results if they exist in session state
+    if st.session_state.email_result:
+        result = st.session_state.email_result
 
         # Verdict
         verdict = result['verdict']
@@ -275,19 +301,17 @@ elif input_type == "Email (.eml file)":
         if st.button("📄 Generate Email Report", type="primary"):
             with st.spinner("Generating report..."):
                 report_path = generate_report(result)
+                with open(report_path, 'r', encoding='utf-8') as f:
+                    st.session_state.email_report_html = f.read()
 
-            with open(report_path, 'r', encoding='utf-8') as f:
-                report_html = f.read()
-
+        # Show Download Button if report is generated
+        if st.session_state.email_report_html:
             st.download_button(
                 label="⬇️ Download Report (HTML)",
-                data=report_html,
-                file_name=os.path.basename(report_path),
+                data=st.session_state.email_report_html,
+                file_name="PhishTrace_Email_Report.html",
                 mime="text/html"
             )
-
-        # Cleanup
-        os.unlink(tmp_path)
 
 
 # Footer
