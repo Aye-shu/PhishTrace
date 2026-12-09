@@ -524,6 +524,7 @@ def generate_email_report(analysis_result, output_path=None):
 
     with open(output_path, 'w', encoding='utf-8') as f:
         f.write(html)
+        
     print(f"✅ Email report saved: {output_path}")
     return output_path
 
