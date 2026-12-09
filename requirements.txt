@@ -13,3 +13,4 @@ streamlit
 flask
 flask-cors
 playwright
+python-dotenv
