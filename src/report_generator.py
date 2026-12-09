@@ -14,6 +14,7 @@ from jinja2 import Template
 # HTML Template for the report
 REPORT_TEMPLATE = """
 <!DOCTYPE html>
+
 <html>
 <head>
     <meta charset="UTF-8">
@@ -408,7 +409,6 @@ def generate_report(analysis_result, evidence=None, output_path=None):
         temp_dir = tempfile.gettempdir()
         timestamp = datetime.now().strftime('%Y%m%d_%H%M%S')
         output_path = os.path.join(temp_dir, f'investigation_{timestamp}.html')
-
     with open(output_path, 'w', encoding='utf-8') as f:
         f.write(html_content)
 
