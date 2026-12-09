@@ -55,7 +55,7 @@ Update the Project Status table:
 ```
 ## 🏗️ Architecture
 
-
+```text
 ┌──────────────┐
 │   URL Input  │
 └──────┬───────┘
