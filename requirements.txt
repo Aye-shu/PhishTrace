@@ -16,3 +16,5 @@ playwright
 python-dotenv
 jinja2
 joblib
+scikit-learn==1.10.0
+numpy
