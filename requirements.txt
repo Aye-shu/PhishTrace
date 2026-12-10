@@ -1,4 +1,4 @@
-pandas==3.1.2
+pandas
 scikit-learn
 matplotlib
 seaborn
@@ -15,9 +15,6 @@ flask-cors
 playwright
 python-dotenv
 jinja2
-joblib==1.6.0
-scikit-learn==1.10.0
-numpy==2.5.5
-git add requirements.txt
-git commit -m "Pinned scikit-learn version"
-git push origin main
+joblib
+scikit-learn
+numpy
