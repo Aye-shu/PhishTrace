@@ -170,7 +170,11 @@ if input_type == "URL":
             </div>
             """, unsafe_allow_html=True)
         with col2:
-            conf = result.get('ml_confidence', 0)
+            # Safely check if confidence is None before multiplying
+            conf = result.get('ml_confidence')
+            if conf is None:
+                conf = 0.0  # Default to 0% if missing
+            
             st.markdown(f"""
             <div class="metric-card">
                 <h3>{conf * 100:.0f}%</h3>
